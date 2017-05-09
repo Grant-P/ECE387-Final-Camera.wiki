@@ -1,5 +1,6 @@
 # Connections
 ## Camera Module
+![Pin Connection Diagram](https://cdn.instructables.com/FE4/V64C/IUKF37JH/FE4V64CIUKF37JH.MEDIUM.jpg)
 
 OV7670 <-> Arduino
 
@@ -10,7 +11,7 @@ OV7670 <-> Arduino
 	SIOD - A4
 	SIOD - 10 kOhm - 3v3
 	VSYNC - D3
-	HREF - Floating, or GND
+	HREF - Floating, or GND (Diagram shows D8, but this is unnecessary)
 	PCLK - D2
 	XCLK - 4.7 kOhm - D11
 	XCLK - 4.7 kOhm - GND
