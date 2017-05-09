@@ -1,3 +1,4 @@
+![Full setup](http://i161.photobucket.com/albums/t240/gammaf88/IMG_1465_zpsvrfkefdf.jpg)
 This guide is intended to give a general overview of what the code is doing.
 
 # Camera_Code
