@@ -1,6 +1,9 @@
 # Known Issues
 ## Image discoloration and distortion
 ### Description
+
+![Image](http://i161.photobucket.com/albums/t240/gammaf88/Screenshot_20170509_160954_zps83wavvc8.png)
+
 The image is almost entirely or entirely green and/or pink, often with a line of noise down the middle of the display.
 ### Possible Solutions
 This is likely due to a hardware problem like a bad connection or defective camera, as the project does occasionally (unreliably) produce full-color photos during certain times.  The camera I purchased was an inexpensive, low-quality version, and I was limited in my choice of connectors.  Soldering the pins instead of using the male-female-male-female-male connection that I used would limit the possibilities for problematic connections.
