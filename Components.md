@@ -8,7 +8,7 @@
 
 Arduino AG
 
-Arduino Uno R3, USB connector, Arduino IDE: ~20 USD
+Arduino Uno R3, USB connector: ~20 USD
 
 [Official Website](https://www.arduino.cc/)
 
@@ -26,6 +26,7 @@ Manufacturer and part number unavailable.  A part similar to the one used is ava
 	VCC/GND – 5V power supply which an onboard regulator lowers to 3.3V, and common ground.
 
 # Camera Module
+![OV7670 Camera Module](https://www.aimagin.com/media/catalog/product/cache/1/thumbnail/9df78eab33525d08d6e5fb8d27136e95/o/v/ov7670-05_1.jpg)
 ## Description
 640 x 480 VGA image sensor module, non-FIFO RAM version.
 ## Manufacturer and Part
@@ -35,7 +36,17 @@ OV7670 Non-FIFO: 7~12 USD
 
 [Data sheet](http://www.electronicaestudio.com/docs/sht001.pdf).
 ## Pins
-
+	3V3 - Power supply.
+	GND - Common gound.
+	SIOC - SCCB interface clock.  Nearly identical to I2C interface, but proprietary.
+	SIOD - SCCB interface data I/O.
+	VSYNC - Vertical synchronization for output.  Indicates the entire frame has been transmitted.
+	HREF - Horizontal reference for output.  Indicates the the start and end of transmission for a single line of pixels.
+	PCLK - Pixel clock output.
+	XCLK - System clock input.
+	D0-D7 - Data output pins.
+	RESET - Clears all registers and resets them to default values when voltage is low.
+	PWDN - Powers down the circuit when voltage is high.
 
 # Additional Electronic Components
 3 x 10 kOhm resistor
