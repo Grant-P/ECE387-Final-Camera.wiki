@@ -6,4 +6,7 @@ Before going into any detail on building and using it, I have to acknowledge Com
 Additional help may be found on the Arduino forums where many people have asked questions about the code and setup, and Mr_arduino (ComputerNerd) has done an excellent job of responding to a lot of concerns: https://forum.arduino.cc/index.php?topic=159557.0
 
 ## mybotic
-His guide uses ComputerNerd's camera code, but contains an alternate frame grabber, which I did not end up using.  The pin connection diagram is extremely useful and is what I used the guide for: http://www.instructables.com/id/OV7670-Arduino-Camera-Sensor-Module-Framecapture-T/
+His guide uses ComputerNerd's camera code, but contains an alternate frame grabber, which I did not end up using, but a detailed list of instructions is available if the frame grabber included in my repository does not work for you.  The pin connection diagram is extremely useful and is what I used the guide for: http://www.instructables.com/id/OV7670-Arduino-Camera-Sensor-Module-Framecapture-T/
+
+# Using This Wiki
+Check out the Components page to ensure you have all of the necessary parts.  Hardware describes how to set up all of the connections, and Software describes what the code is doing and how to run it.
