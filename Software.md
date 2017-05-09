@@ -31,4 +31,43 @@ A function for checking if the button has been pressed.  Personal code.
 Contains 2 swich/cases.  The first determines the action to be taken based on the current state.  This is done first, as the main() method sets the initial state before the first tick of the state machine.  The transitions are described in the second switch/case.  The states work as follows:  "initial" is the starting state, and runs setup() once before moving to waitRise.  "waitRise" moves to taking a picture if the button has been pressed, and transitions back to itself otherwise.  "takePic" captures the image based on the resolution being used, and moves to "savePic", a currently state that will be used to save the image to the MicroSD, but currently only moves to waitFall.  "waitFall" checks to see if the user has yet to stop pressing the button.  If the button is still being held down, it waits, otherwise it moves to waitRise so the user can take another picture.  This state prevents multiple pictures from being taken unintentionally with a single press of the button.  The last line moves the state machine to the next state.  Personal code.
     main()
 Sets the first state and ticks the state machine continuously.
+
+## ov7670.c
+Sets the many register values within the OV7670 that are needed for normal operation, and to use some of its features, like auto white-correction.  It also contains several methods for initializing the camera and using it.
+
+## Makefile
+Contains code necessary to compile the program.  The ones you will need are as follows:
+
+    make clean
+
+Cleans up, removing all output files from previous compilations.
+
+    make hex
+
+Compiles the code into the hex file that will be uploaded to the Arduino.
+
+    make writeflash
+
+Uploads the code to the Arduino.
+
 # Frame_Grabber
+## main.c
+Code run on a personal computer connected to the Arduino to get the captured image from the Arduino and display it as a JPEG in a separate window.
+
+## build
+Compiles the code and produces the output file "grab".
+
+## vga/qvga/qqvga
+Scripts for capturing the image, depending on which quality you are using.  It runs ./grab in the command line and gives it the necessary arguments (To explain what they mean, I will be using qqvga as an example)
+
+    160 120
+The horizontal and vertical dimensions of the image.  Should only be one of three possible sets of values depending on your resolution.
+
+    yuv422
+The color space of the image.  yuv422 works, and while rgb565, jpeg, and raw should be available options, the code written for them by ComputerNerd is buggy and should not be used.
+
+    1000000
+Baud rate for the communication.  This is the only value that works, and should not be changed.
+
+    /dev/ttyACM0
+The port the image is coming from.  Instructions for changing this as necessary are given in README.txt under the master branch.
