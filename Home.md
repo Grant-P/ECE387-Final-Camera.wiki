@@ -10,3 +10,5 @@ His guide uses ComputerNerd's camera code, but contains an alternate frame grabb
 
 # Using This Wiki
 Check out the Components page to ensure you have all of the necessary parts.  Hardware describes how to set up all of the connections, and Software describes what the code is doing and how to run it.  Problems covers known issues and incomplete portions of the project.
+
+All links accessed 9 May 2017.
